@@ -1,11 +1,23 @@
-> **CultureReset fork of [n8n-io/n8n](https://github.com/n8n-io/n8n).** Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
->
-> - **Why it is here:** Source reference for the workflow tool NODE uses for booking-email intake and automations.
-> - **Does anything run from it:** No. NODE runs the official n8n image, not a build of this fork.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/n8n-io/n8n).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[n8n-io/n8n](https://github.com/n8n-io/n8n)** (default branch `master`). Upstream describes itself as: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+
+- **Why it is here:** Source reference for the workflow tool NODE uses for booking-email intake and automations.
+- **Does anything run from it:** No. NODE runs the official n8n image, not a build of this fork.
+- **Sync state:** This copy branched from upstream commit `a66221d` (2026-09-29). Upstream `master` now has 4114 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/n8n-io/n8n).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `4009c95` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+### Other CultureReset branches
+
+These branches on this copy have CultureReset-style names. They are not the default branch and were not reviewed for this README: `ai-stack-adapter-2026-11-07`.
+
+The upstream README follows unchanged.
 
 ---
 
